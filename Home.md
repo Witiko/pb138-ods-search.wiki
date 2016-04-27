@@ -1,1 +1,1 @@
-Toto je wiki projektu "Vyhledávání dat v souboru ve formátu Open Document Spreadsheet" z předmětu PB138. Řešiteli projektu jsou Matěj Majer, Svetlana Markosová, Vít Novotný a Klára Košecká s [následujícím rozdělením rolí](Rozdělení-rolí.md).
+Toto je wiki projektu "Vyhledávání dat v souboru ve formátu Open Document Spreadsheet" z předmětu PB138. Řešiteli projektu jsou Matěj Majer, Svetlana Markosová, Vít Novotný a Klára Košecká s [[následujícím rozdělením rolí|Rozdělení rolí]].
