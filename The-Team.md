@@ -1,4 +1,4 @@
-The developers of the projects are Matěj Majer, Svetlana Markosová, Vít Novotný a Klára Košecká.
+The developers of the project are Matěj Majer, Svetlana Markosová, Vít Novotný and Klára Košecká.
 
 We have divided our responsibilities as follows:
 
