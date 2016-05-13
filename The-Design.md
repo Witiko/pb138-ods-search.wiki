@@ -2,7 +2,7 @@ The project consists of three packages:
 
   * `common`,
   * `cli`, and
-  * `gui`
+  * `gui`.
 
 To fully qualify the names of the packages, prefix them with `cz.muni.fi.pb138`. We will omit the fully qualified names here for the sake of brevity.
 
