@@ -3,12 +3,18 @@ The project consists of three packages: `common`, `cli`, and `gui`. To fully qua
 # The `common` package
 This package contain classes and interfaces that represent an Open Document Spreadsheet. Cells can be retrieved from a spreadsheet using fixed string queries or coordinates via the `Spreadsheet` interface. This interface is implemented by the `SpreadsheetImpl` class.
 
+There are three additional classes within the `common` package:
+
+  * `DummySpreadSheetImpl`,
+  * `SpreadSheetImplException`, and
+  * `XPathVariableResolverImpl`.
+
+`DummySpreadSheetImpl` is a placeholder implementation of the `SpreadSheet` interface that was used for the development of the `cli` and `gui` packages when  the `SpreadSheetImpl` class has not yet been implemented. `SpreadSheetImplException` is an umbrella class for exceptions thrown during the construction of a `SpreadSheetImpl` instance . `XPathVariableResolverImpl` is a helper class that provides mapping from XPath variables to Java variables for the XPath processor.
+
 # The `cli` package
 The `cli` package implements the command-line interface of the program. Its `cli.Main` class receives arguments from the command-line, runs the corresponding queries on the input spreadsheets, and returns the result to the standard output in a text format.
 
-Package is implemented using Apache Commons CLI library to parse command-line arguments and generate basic usage and help information. 
-
-GNU like option syntax is used:
+the package is implemented using Apache Commons CLI library to parse command-line arguments and generate basic usage and help information. GNU-like option syntax is used:
 
     usage: java -cp pb138-ods-search.jar [-h] [-i] [-s <arg>] [-x] [FILE]...
        -h,--help             Help
