@@ -10,11 +10,11 @@ Package is implemented using Apache Commons CLI library to parse command-line ar
 
 It uses GNU like option syntax:
 
-usage: java -cp pb138-ods-search.jar [-h] [-i] [-s <arg>] [-x] [FILE]...
-     -h,--help             Help
-     -i,--case-sensitive   Use case sensitive search
-     -s,--string <arg>     String to be used for search
-     -x,--exact-match      Use exact match search
+    usage: java -cp pb138-ods-search.jar [-h] [-i] [-s <arg>] [-x] [FILE]...
+       -h,--help             Help
+       -i,--case-sensitive   Use case sensitive search
+       -s,--string <arg>     String to be used for search
+       -x,--exact-match      Use exact match search
 
 # The `gui` package
 The `gui` package implements the graphical user interface of the program, which is implemented via the Swing library. Like in the case of the `cli` package, queries are ran on the input spreadsheets, and then reported to the user through the interface.
