@@ -6,6 +6,16 @@ This package contain classes and interfaces that represent an Open Document Spre
 # The `cli` package
 The `cli` package implements the command-line interface of the program. Its `cli.Main` class receives arguments from the command-line, runs the corresponding queries on the input spreadsheets, and returns the result to the standard output in a text format.
 
+Package is implemented using Apache Commons CLI library to parse command-line arguments and generate basic usage and help information. 
+
+It uses GNU like option syntax:
+
+usage: java -cp pb138-ods-search.jar [-h] [-i] [-s <arg>] [-x] [FILE]...
+     -h,--help             Help
+     -i,--case-sensitive   Use case sensitive search
+     -s,--string <arg>     String to be used for search
+     -x,--exact-match      Use exact match search
+
 # The `gui` package
 The `gui` package implements the graphical user interface of the program, which is implemented via the Swing library. Like in the case of the `cli` package, queries are ran on the input spreadsheets, and then reported to the user through the interface.
 
