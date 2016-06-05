@@ -21,7 +21,7 @@ When the `SpreadsheetImpl` class loads an ODS file, it checks its well-formednes
 # The `cli` package
 The `cli` package implements the command-line interface of the program. Its `cli.Main` class receives arguments from the command-line, runs the corresponding queries on the input spreadsheets, and returns the result to the standard output in a text format.
 
-the package is implemented using Apache Commons CLI library to parse command-line arguments and generate basic usage and help information. GNU-like option syntax is used:
+The package is implemented using Apache Commons CLI library to parse command-line arguments and generate basic usage and help information. GNU-like option syntax is used:
 
     usage: java -cp pb138-ods-search.jar [-h] [-i] [-s <arg>] [-x] [FILE]...
        -h,--help             Help
@@ -29,7 +29,34 @@ the package is implemented using Apache Commons CLI library to parse command-lin
        -s,--string <arg>     String to be used for search
        -x,--exact-match      Use exact match search
 
-# The `gui` package
-The `gui` package implements the graphical user interface of the program, which is implemented via the Swing library. Like in the case of the `cli` package, queries are ran on the input spreadsheets, and then reported to the user through the interface.
+There are also three resource bundle files inside the `gui` package:
 
-![An early version of the Swing GUI of the program](gui.png)
+  * `MainFrame.properties`,
+  * `MainFrame_cs.properties`, and
+  * `MainFrame_sk.properties`.
+
+These files provide the English, Czech, and Slovak translation of the CLI.
+
+# The `gui` package
+The `gui` package implements the graphical user interface of the program, which is implemented via the Swing library. The user can load one or more spreadsheets and then execute queries on these. The results are displayed in a table as a list and can be sorted based on different criteria. When a result is selected, a second table displays the cell and its surroundings in the original spreadsheet to provide contextual information.
+
+There are three classes inside the `gui` package:
+
+  * `MainFrame`,
+  * `ResultTableModel`, and
+  * `ContextTableModel`.
+
+The `MainFrame` class implements the main frame of the GUI. The `ResultTableModel` and `ContextTableModel` implement the data models of the table with results and the table with contextual information about the selected cell.
+
+ ![The Swing GUI](gui.png)
+
+There are also six resource bundle files inside the `gui` package:
+
+  * `MainFrame.properties`,
+  * `MainFrame_cs.properties`,
+  * `MainFrame_sk.properties`,
+  * `ResultTableModel.properties`,
+  * `ResultTableModel_cs.properties`, and
+  * `ResultTableModel_sk.properties`.
+
+These files provide the English, Czech, and Slovak translation of the GUI.
