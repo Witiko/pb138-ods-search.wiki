@@ -5,11 +5,18 @@ This package contain classes and interfaces that represent an Open Document Spre
 
 There are three additional classes within the `common` package:
 
-  * `DummySpreadSheetImpl`,
-  * `SpreadSheetImplException`, and
+  * `DummySpreadsheetImpl`,
+  * `SpreadsheetImplException`, and
   * `XPathVariableResolverImpl`.
 
-`DummySpreadSheetImpl` is a placeholder implementation of the `SpreadSheet` interface that was used for the development of the `cli` and `gui` packages when  the `SpreadSheetImpl` class has not yet been implemented. `SpreadSheetImplException` is an umbrella class for exceptions thrown during the construction of a `SpreadSheetImpl` instance . `XPathVariableResolverImpl` is a helper class that provides mapping from XPath variables to Java variables for the XPath processor.
+`DummySpreadsheetImpl` is a placeholder implementation of the `Spreadsheet` interface that was used for the development of the `cli` and `gui` packages when  the `SpreadsheetImpl` class has not yet been implemented. `SpreadsheetImplException` is an umbrella class for exceptions thrown during the construction of a `SpreadsheetImpl` instance . `XPathVariableResolverImpl` is a helper class that provides mapping from XPath variables to Java variables for the XPath processor.
+
+There are also two additional XML files within the `common` package:
+
+  * `transform.xsl` and
+  * `transformed.xsd`.
+
+When the `SpreadsheetImpl` class loads an ODS file, it checks its well-formedness and transforms it using the `transform.xsl` XSLT transformation to a simplified XML format. The output is validated against the `transformed.xsd` XML schema that describes the intermediary format and stored in-memory as a byte array. Any further queries are translated to XPath expressions and performed on the in-memory simplified representation.
 
 # The `cli` package
 The `cli` package implements the command-line interface of the program. Its `cli.Main` class receives arguments from the command-line, runs the corresponding queries on the input spreadsheets, and returns the result to the standard output in a text format.
