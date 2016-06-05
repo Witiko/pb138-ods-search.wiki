@@ -40,13 +40,15 @@ These files provide the English, Czech, and Slovak translation of the CLI.
 # The `gui` package
 The `gui` package implements the graphical user interface of the program, which is implemented via the Swing library. The user can load one or more spreadsheets and then execute queries on these. The results are displayed in a table as a list and can be sorted based on different criteria. When a result is selected, a second table displays the cell and its surroundings in the original spreadsheet to provide contextual information.
 
-There are three classes inside the `gui` package:
+There are five classes inside the `gui` package:
 
   * `MainFrame`,
-  * `ResultTableModel`, and
-  * `ContextTableModel`.
+  * `ResultTableModel`,
+  * `ContextTableModel`,
+  * `ColumnNumber`, and
+  * `ColumnNumberCellRenderer`.
 
-The `MainFrame` class implements the main frame of the GUI. The `ResultTableModel` and `ContextTableModel` implement the data models of the table with results and the table with contextual information about the selected cell.
+The `MainFrame` class implements the main frame of the GUI. The `ResultTableModel` and `ContextTableModel` implement the data models of the table of results and the table with contextual information about the selected cell. The `ColumnNumber` class represents the column number in a spreadsheet and provides the `ColumnNumber:toString` method, which formats the colum number in base 26, as spreadsheet editors do. The `ColumnNumberCellRenderer` class is a cell renderer that changes the rendering of the cell number cells inside the table of results to the one provided by the `ColumnNumber:toString` method.
 
  ![The Swing GUI](gui.png)
 
