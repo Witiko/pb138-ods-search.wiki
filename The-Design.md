@@ -23,7 +23,7 @@ The `cli` package implements the command-line interface of the program. Its `cli
 
 The package is implemented using Apache Commons CLI library to parse command-line arguments and generate basic usage and help information. GNU-like option syntax is used:
 
-    usage: java -cp pb138-ods-search.jar [-h] [-i] [-s <arg>] [-x] [FILE]...
+    usage: java -jar pb138-ods-search.jar [-h] [-i] [-x] -s <arg> [FILE]...
        -h,--help             Help
        -i,--case-sensitive   Use case sensitive search
        -s,--string <arg>     String to be used for search
