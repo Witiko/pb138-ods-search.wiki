@@ -1,0 +1,6 @@
+These are the final reports of the individual [[team members|The Team]]:
+
+ * Vít Novotný (in Czech) –
+   [DocBook](http://witiko.github.io/pb138-ods-search/xnovot32.dbk),
+   [PDF](http://witiko.github.io/pb138-ods-search/xnovot32.pdf),
+   [HTML](http://witiko.github.io/pb138-ods-search/xnovot32.html)
