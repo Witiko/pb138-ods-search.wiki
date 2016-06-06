@@ -25,7 +25,7 @@ The package is implemented using Apache Commons CLI library to parse command-lin
 
     usage: java -jar pb138-ods-search.jar [-h] [-i] [-x] -s <arg> [FILE]...
        -h,--help             Help
-       -i,--ignore-case      Use case-insensitive search
+       -I,--ignore-case      Use case-insensitive search
        -s,--string <arg>     String to be used for search
        -x,--exact-match      Use exact match search
 
