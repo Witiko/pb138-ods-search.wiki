@@ -8,7 +8,7 @@ These are the final reports of the individual [[team members|The Team]]:
    [DocBook](http://witiko.github.io/pb138-ods-search/xmarkos.dbk),
    [PDF](http://witiko.github.io/pb138-ods-search/xmarkos.pdf),
    [HTML](http://witiko.github.io/pb138-ods-search/xmarkos.html)
- * Matěj Majer (in Slovak) –
+ * Matej Majer (in Slovak) –
    [DocBook](http://witiko.github.io/pb138-ods-search/xmajer2.dbk),
    [PDF](http://witiko.github.io/pb138-ods-search/xmajer2.pdf),
    [HTML](http://witiko.github.io/pb138-ods-search/xmajer2.html)

@@ -1,5 +1,5 @@
 The developers of the project are
-[Matěj Majer][MatejMajer],
+[Matej Majer][MatejMajer],
 [Svetlana Markosová][markosova],
 [Vít Novotný][witiko], and
 [Petr Kratochvíla][poooow].
@@ -8,7 +8,7 @@ We have divided our responsibilities as follows:
 
  * Graphical User Interface: [Vít Novotný][witiko]
  * Command-Line Interface: [Petr Kratochvíla][poooow]
- * Backend: [Matěj Majer][MatejMajer], [Svetlana Markosová][markosova]
+ * Backend: [Matej Majer][MatejMajer], [Svetlana Markosová][markosova]
 
 The team leader is [Klára Košecká][KlaraKosecka].  
 The project supervisor is [Luděk Bártek][ludekbartek].
